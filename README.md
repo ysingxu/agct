@@ -59,7 +59,7 @@ The script will automatically: check Python, create virtual environment, install
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/agct.git
+git clone https://github.com/ysingxu/agct.git
 cd agct
 
 # Create virtual environment (recommended)
